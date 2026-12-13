@@ -1,0 +1,14 @@
+
+{
+  "name": "jarvis-ai-server",
+  "version": "1.0.0",
+  "description": "JARVIS AI assistant server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "express": "^4.21.2"
+  }
+}
